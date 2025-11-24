@@ -1,0 +1,15 @@
+{
+  "source": "restcountries.com",
+  "collection_date": "2025-11-24T11:53:27.378486",
+  "records_count": 246,
+  "format": "csv",
+  "schema": [
+    "country",
+    "capital",
+    "latitude",
+    "longitude",
+    "region",
+    "subregion",
+    "population"
+  ]
+}

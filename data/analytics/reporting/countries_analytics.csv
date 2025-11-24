@@ -1,0 +1,244 @@
+country_id,country,capital,latitude,longitude,region,subregion,population,population_category,development_index,hemisphere,data_source,processing_date,data_quality_score,continent
+1,Antigua and Barbuda,Saint John's,17.05,-61.8,Americas,Caribbean,103603,Petit pays,0.1,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+2,Bhutan,Thimphu,27.5,90.5,Asia,Southern Asia,784043,Petit pays,0.78,Nord,restcountries_v1,2025-11-24,0.95,Asie
+3,Italy,Rome,42.83333333,12.83333333,Europe,Southern Europe,58927633,Très grand pays,58.93,Nord,restcountries_v1,2025-11-24,0.95,Europe
+4,Tuvalu,Funafuti,-8.0,178.0,Oceania,Polynesia,10643,Petit pays,0.01,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+5,Anguilla,The Valley,18.25,-63.16666666,Americas,Caribbean,16010,Petit pays,0.02,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+6,Australia,Canberra,-27.0,133.0,Oceania,Australia and New Zealand,27536874,Grand pays,27.54,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+7,Belize,Belmopan,17.25,-88.75,Americas,Central America,417634,Petit pays,0.42,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+8,Vanuatu,Port Vila,-16.0,167.0,Oceania,Melanesia,321409,Petit pays,0.32,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+9,Belarus,Minsk,53.0,28.0,Europe,Eastern Europe,9109280,Moyen pays,9.11,Nord,restcountries_v1,2025-11-24,0.95,Europe
+10,Mauritius,Port Louis,-20.28333333,57.55,Africa,Eastern Africa,1243741,Moyen pays,1.24,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+11,Laos,Vientiane,18.0,105.0,Asia,South-Eastern Asia,7647000,Moyen pays,7.65,Nord,restcountries_v1,2025-11-24,0.95,Asie
+12,Senegal,Dakar,14.0,-14.0,Africa,Western Africa,18593258,Grand pays,18.59,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+13,Turkey,Ankara,39.0,35.0,Asia,Western Asia,85664944,Très grand pays,85.66,Nord,restcountries_v1,2025-11-24,0.95,Asie
+14,Bolivia,Sucre,-17.0,-65.0,Americas,South America,11365333,Grand pays,11.37,Sud,restcountries_v1,2025-11-24,0.95,Amériques
+15,Sri Lanka,Sri Jayawardenepura Kotte,7.0,81.0,Asia,Southern Asia,21763170,Grand pays,21.76,Nord,restcountries_v1,2025-11-24,0.95,Asie
+16,Norfolk Island,Kingston,-29.03333333,167.95,Oceania,Australia and New Zealand,2188,Petit pays,0.0,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+17,China,Beijing,35.0,105.0,Asia,Eastern Asia,1408280000,Très grand pays,1408.28,Nord,restcountries_v1,2025-11-24,0.95,Asie
+18,Caribbean Netherlands,Kralendijk,12.18,-68.25,Americas,Caribbean,31980,Petit pays,0.03,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+19,Guernsey,St. Peter Port,49.46666666,-2.58333333,Europe,Northern Europe,64781,Petit pays,0.06,Nord,restcountries_v1,2025-11-24,0.95,Europe
+20,Sudan,Khartoum,15.0,30.0,Africa,Northern Africa,51662000,Très grand pays,51.66,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+21,Mayotte,Mamoudzou,-12.83333333,45.16666666,Africa,Eastern Africa,320901,Petit pays,0.32,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+22,Saint Barthélemy,Gustavia,18.5,-63.41666666,Americas,Caribbean,10562,Petit pays,0.01,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+23,Vatican City,Vatican City,41.9,12.45,Europe,Southern Europe,882,Petit pays,0.0,Nord,restcountries_v1,2025-11-24,0.95,Europe
+24,Turks and Caicos Islands,Cockburn Town,21.75,-71.58333333,Americas,Caribbean,50828,Petit pays,0.05,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+25,Curaçao,Willemstad,12.116667,-68.933333,Americas,Caribbean,156115,Petit pays,0.16,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+26,Botswana,Gaborone,-22.0,24.0,Africa,Southern Africa,2359609,Moyen pays,2.36,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+27,Benin,Porto-Novo,9.5,2.25,Africa,Western Africa,13224860,Grand pays,13.22,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+28,Lithuania,Vilnius,56.0,24.0,Europe,Northern Europe,2894886,Moyen pays,2.89,Nord,restcountries_v1,2025-11-24,0.95,Europe
+29,Montserrat,Plymouth,16.75,-62.2,Americas,Caribbean,4386,Petit pays,0.0,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+30,British Virgin Islands,Road Town,18.431383,-64.62305,Americas,Caribbean,39471,Petit pays,0.04,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+31,Burundi,Gitega,-3.5,30.0,Africa,Eastern Africa,12332788,Grand pays,12.33,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+32,Ireland,Dublin,53.0,-8.0,Europe,Northern Europe,5458600,Moyen pays,5.46,Nord,restcountries_v1,2025-11-24,0.95,Europe
+33,Solomon Islands,Honiara,-8.0,159.0,Oceania,Melanesia,750325,Petit pays,0.75,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+34,Bermuda,Hamilton,32.33333333,-64.75,Americas,North America,64055,Petit pays,0.06,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+35,Finland,Helsinki,64.0,26.0,Europe,Northern Europe,5650325,Moyen pays,5.65,Nord,restcountries_v1,2025-11-24,0.95,Europe
+36,Peru,Lima,-10.0,-76.0,Americas,South America,34350244,Grand pays,34.35,Sud,restcountries_v1,2025-11-24,0.95,Amériques
+37,Bangladesh,Dhaka,24.0,90.0,Asia,Southern Asia,169828911,Très grand pays,169.83,Nord,restcountries_v1,2025-11-24,0.95,Asie
+38,Denmark,Copenhagen,56.0,10.0,Europe,Northern Europe,6011488,Moyen pays,6.01,Nord,restcountries_v1,2025-11-24,0.95,Europe
+39,Saint Vincent and the Grenadines,Kingstown,13.25,-61.2,Americas,Caribbean,110872,Petit pays,0.11,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+40,Dominican Republic,Santo Domingo,19.0,-70.66666666,Americas,Caribbean,10771504,Grand pays,10.77,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+41,Moldova,Chișinău,47.0,29.0,Europe,Eastern Europe,2749076,Moyen pays,2.75,Nord,restcountries_v1,2025-11-24,0.95,Europe
+42,Bulgaria,Sofia,43.0,25.0,Europe,Southeast Europe,6437360,Moyen pays,6.44,Nord,restcountries_v1,2025-11-24,0.95,Europe
+43,Costa Rica,San José,10.0,-84.0,Americas,Central America,5309625,Moyen pays,5.31,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+44,Namibia,Windhoek,-22.0,17.0,Africa,Southern Africa,3022401,Moyen pays,3.02,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+45,Svalbard and Jan Mayen,Longyearbyen,78.0,20.0,Europe,Northern Europe,2530,Petit pays,0.0,Nord,restcountries_v1,2025-11-24,0.95,Europe
+46,Luxembourg,Luxembourg,49.75,6.16666666,Europe,Western Europe,681973,Petit pays,0.68,Nord,restcountries_v1,2025-11-24,0.95,Europe
+47,Russia,Moscow,60.0,100.0,Europe,Eastern Europe,146028325,Très grand pays,146.03,Nord,restcountries_v1,2025-11-24,0.95,Europe
+48,United Arab Emirates,Abu Dhabi,24.0,54.0,Asia,Western Asia,11294243,Grand pays,11.29,Nord,restcountries_v1,2025-11-24,0.95,Asie
+49,Sint Maarten,Philipsburg,18.033333,-63.05,Americas,Caribbean,41349,Petit pays,0.04,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+50,Bahamas,Nassau,25.0343,-77.3963,Americas,Caribbean,398165,Petit pays,0.4,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+51,Japan,Tokyo,36.0,138.0,Asia,Eastern Asia,123210000,Très grand pays,123.21,Nord,restcountries_v1,2025-11-24,0.95,Asie
+52,Nigeria,Abuja,10.0,8.0,Africa,Western Africa,223800000,Très grand pays,223.8,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+53,Ghana,Accra,8.0,-2.0,Africa,Western Africa,33742380,Grand pays,33.74,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+54,Sierra Leone,Freetown,8.5,-11.5,Africa,Western Africa,9077691,Moyen pays,9.08,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+55,Saint Pierre and Miquelon,Saint-Pierre,46.83333333,-56.33333333,Americas,North America,5819,Petit pays,0.01,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+56,Albania,Tirana,41.0,20.0,Europe,Southeast Europe,2363314,Moyen pays,2.36,Nord,restcountries_v1,2025-11-24,0.95,Europe
+57,Tokelau,Fakaofo,-9.0,-172.0,Oceania,Polynesia,2608,Petit pays,0.0,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+58,"Saint Helena, Ascension and Tristan da Cunha",Jamestown,-15.95,-5.72,Africa,Western Africa,5651,Petit pays,0.01,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+59,Tonga,Nuku'alofa,-20.0,-175.0,Oceania,Polynesia,100179,Petit pays,0.1,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+60,Turkmenistan,Ashgabat,40.0,60.0,Asia,Central Asia,7057841,Moyen pays,7.06,Nord,restcountries_v1,2025-11-24,0.95,Asie
+61,Djibouti,Djibouti,11.5,43.0,Africa,Eastern Africa,1066809,Moyen pays,1.07,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+62,Central African Republic,Bangui,7.0,21.0,Africa,Middle Africa,6470307,Moyen pays,6.47,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+63,Lebanon,Beirut,33.83333333,35.83333333,Asia,Western Asia,5490000,Moyen pays,5.49,Nord,restcountries_v1,2025-11-24,0.95,Asie
+64,Latvia,Riga,57.0,25.0,Europe,Northern Europe,1829000,Moyen pays,1.83,Nord,restcountries_v1,2025-11-24,0.95,Europe
+65,Cocos (Keeling) Islands,West Island,-12.1642,96.871,Oceania,Australia and New Zealand,593,Petit pays,0.0,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+66,Gambia,Banjul,13.46666666,-16.56666666,Africa,Western Africa,2422712,Moyen pays,2.42,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+67,Honduras,Tegucigalpa,15.0,-86.5,Americas,Central America,9892632,Moyen pays,9.89,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+68,Niue,Alofi,-19.03333333,-169.86666666,Oceania,Polynesia,1681,Petit pays,0.0,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+69,Mauritania,Nouakchott,20.0,-12.0,Africa,Western Africa,4927532,Moyen pays,4.93,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+70,Kosovo,Pristina,42.666667,21.166667,Europe,Southeast Europe,1585566,Moyen pays,1.59,Nord,restcountries_v1,2025-11-24,0.95,Europe
+71,Wallis and Futuna,Mata-Utu,-13.3,-176.2,Oceania,Polynesia,11620,Petit pays,0.01,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+72,French Polynesia,Papeetē,-17.6797,-149.4068,Oceania,Polynesia,279500,Petit pays,0.28,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+73,Togo,Lomé,8.0,1.16666666,Africa,Western Africa,8095498,Moyen pays,8.1,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+74,Belgium,Brussels,50.83333333,4.0,Europe,Western Europe,11825551,Grand pays,11.83,Nord,restcountries_v1,2025-11-24,0.95,Europe
+75,Zambia,Lusaka,-15.0,30.0,Africa,Eastern Africa,19693423,Grand pays,19.69,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+76,Cayman Islands,George Town,19.3133,-81.2546,Americas,Caribbean,84738,Petit pays,0.08,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+77,Pitcairn Islands,Adamstown,-25.06666666,-130.1,Oceania,Polynesia,35,Petit pays,0.0,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+78,Cook Islands,Avarua,-21.23333333,-159.76666666,Oceania,Polynesia,15040,Petit pays,0.02,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+79,Madagascar,Antananarivo,-20.0,47.0,Africa,Eastern Africa,31727042,Grand pays,31.73,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+80,Montenegro,Podgorica,42.5,19.3,Europe,Southeast Europe,623327,Petit pays,0.62,Nord,restcountries_v1,2025-11-24,0.95,Europe
+81,South Korea,Seoul,37.0,127.5,Asia,Eastern Asia,51159889,Très grand pays,51.16,Nord,restcountries_v1,2025-11-24,0.95,Asie
+82,Ethiopia,Addis Ababa,8.0,38.0,Africa,Eastern Africa,111652998,Très grand pays,111.65,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+83,Mongolia,Ulan Bator,46.0,105.0,Asia,Eastern Asia,3544835,Moyen pays,3.54,Nord,restcountries_v1,2025-11-24,0.95,Asie
+84,Slovakia,Bratislava,48.66666666,19.5,Europe,Central Europe,5413813,Moyen pays,5.41,Nord,restcountries_v1,2025-11-24,0.95,Europe
+85,Cuba,Havana,21.5,-80.0,Americas,Caribbean,9748007,Moyen pays,9.75,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+86,Guatemala,Guatemala City,15.5,-90.25,Americas,Central America,18079810,Grand pays,18.08,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+87,French Guiana,Cayenne,4.0,-53.0,Americas,South America,292354,Petit pays,0.29,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+88,Norway,Oslo,62.0,10.0,Europe,Northern Europe,5606944,Moyen pays,5.61,Nord,restcountries_v1,2025-11-24,0.95,Europe
+89,Grenada,St. George's,12.11666666,-61.66666666,Americas,Caribbean,109021,Petit pays,0.11,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+90,Réunion,Saint-Denis,-21.15,55.5,Africa,Eastern Africa,896175,Petit pays,0.9,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+91,Chile,Santiago,-30.0,-71.0,Americas,South America,20206953,Grand pays,20.21,Sud,restcountries_v1,2025-11-24,0.95,Amériques
+92,Colombia,Bogotá,4.0,-72.0,Americas,South America,53057212,Très grand pays,53.06,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+93,Saudi Arabia,Riyadh,25.0,45.0,Asia,Western Asia,35300280,Grand pays,35.3,Nord,restcountries_v1,2025-11-24,0.95,Asie
+94,Israel,Jerusalem,31.47,35.13,Asia,Western Asia,10134800,Grand pays,10.13,Nord,restcountries_v1,2025-11-24,0.95,Asie
+95,Germany,Berlin,51.0,9.0,Europe,Western Europe,83491249,Très grand pays,83.49,Nord,restcountries_v1,2025-11-24,0.95,Europe
+96,New Zealand,Wellington,-41.0,174.0,Oceania,Australia and New Zealand,5324700,Moyen pays,5.32,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+97,Greenland,Nuuk,72.0,-40.0,Americas,North America,56542,Petit pays,0.06,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+98,Kyrgyzstan,Bishkek,41.0,75.0,Asia,Central Asia,7281800,Moyen pays,7.28,Nord,restcountries_v1,2025-11-24,0.95,Asie
+99,El Salvador,San Salvador,13.83333333,-88.91666666,Americas,Central America,6029976,Moyen pays,6.03,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+100,Faroe Islands,Tórshavn,62.0,-7.0,Europe,Northern Europe,54885,Petit pays,0.05,Nord,restcountries_v1,2025-11-24,0.95,Europe
+101,Palau,Ngerulmud,7.5,134.5,Oceania,Micronesia,16733,Petit pays,0.02,Nord,restcountries_v1,2025-11-24,0.95,Océanie
+102,Malta,Valletta,35.9375,14.3754,Europe,Southern Europe,574250,Petit pays,0.57,Nord,restcountries_v1,2025-11-24,0.95,Europe
+103,Syria,Damascus,35.0,38.0,Asia,Western Asia,25620000,Grand pays,25.62,Nord,restcountries_v1,2025-11-24,0.95,Asie
+104,Timor-Leste,Dili,-8.83333333,125.91666666,Asia,South-Eastern Asia,1391221,Moyen pays,1.39,Sud,restcountries_v1,2025-11-24,0.95,Asie
+105,Croatia,Zagreb,45.16666666,15.5,Europe,Southeast Europe,3866233,Moyen pays,3.87,Nord,restcountries_v1,2025-11-24,0.95,Europe
+106,Papua New Guinea,Port Moresby,-6.0,147.0,Oceania,Melanesia,11781559,Grand pays,11.78,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+107,Netherlands,Amsterdam,52.5,5.75,Europe,Western Europe,18100436,Grand pays,18.1,Nord,restcountries_v1,2025-11-24,0.95,Europe
+108,Liberia,Monrovia,6.5,-9.5,Africa,Western Africa,5248621,Moyen pays,5.25,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+109,Somalia,Mogadishu,10.0,49.0,Africa,Eastern Africa,19655000,Grand pays,19.66,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+110,Venezuela,Caracas,8.0,-66.0,Americas,South America,28517000,Grand pays,28.52,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+111,Haiti,Port-au-Prince,19.0,-72.41666666,Americas,Caribbean,11867032,Grand pays,11.87,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+112,Algeria,Algiers,28.0,3.0,Africa,Northern Africa,47400000,Grand pays,47.4,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+113,Northern Mariana Islands,Saipan,15.2,145.75,Oceania,Micronesia,47329,Petit pays,0.05,Nord,restcountries_v1,2025-11-24,0.95,Océanie
+114,Saint Martin,Marigot,18.0708,-63.0501,Americas,Caribbean,31496,Petit pays,0.03,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+115,Aruba,Oranjestad,12.5,-69.96666666,Americas,Caribbean,107566,Petit pays,0.11,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+116,Egypt,Cairo,27.0,30.0,Africa,Northern Africa,107271260,Très grand pays,107.27,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+117,Malawi,Lilongwe,-13.5,34.0,Africa,Eastern Africa,20734262,Grand pays,20.73,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+118,Equatorial Guinea,Malabo,2.0,10.0,Africa,Middle Africa,1668768,Moyen pays,1.67,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+119,United States Virgin Islands,Charlotte Amalie,18.35,-64.933333,Americas,Caribbean,87146,Petit pays,0.09,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+120,Ecuador,Quito,-2.0,-77.5,Americas,South America,18103660,Grand pays,18.1,Sud,restcountries_v1,2025-11-24,0.95,Amériques
+121,Uzbekistan,Tashkent,41.0,64.0,Asia,Central Asia,37859698,Grand pays,37.86,Nord,restcountries_v1,2025-11-24,0.95,Asie
+122,Gabon,Libreville,-1.0,11.75,Africa,Middle Africa,2469296,Moyen pays,2.47,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+123,South Sudan,Juba,7.0,30.0,Africa,Middle Africa,15786898,Grand pays,15.79,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+124,Iran,Tehran,32.0,53.0,Asia,Southern Asia,85961000,Très grand pays,85.96,Nord,restcountries_v1,2025-11-24,0.95,Asie
+125,Kazakhstan,Astana,48.0196,66.9237,Asia,Central Asia,20426568,Grand pays,20.43,Nord,restcountries_v1,2025-11-24,0.95,Asie
+126,Nicaragua,Managua,13.0,-85.0,Americas,Central America,6803886,Moyen pays,6.8,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+127,Iceland,Reykjavik,65.0,-18.0,Europe,Northern Europe,391810,Petit pays,0.39,Nord,restcountries_v1,2025-11-24,0.95,Europe
+128,Slovenia,Ljubljana,46.11666666,14.81666666,Europe,Central Europe,2130638,Moyen pays,2.13,Nord,restcountries_v1,2025-11-24,0.95,Europe
+129,Guadeloupe,Basse-Terre,16.25,-61.583333,Americas,Caribbean,378561,Petit pays,0.38,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+130,Cameroon,Yaoundé,6.0,12.0,Africa,Middle Africa,29442327,Grand pays,29.44,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+131,Argentina,Buenos Aires,-34.0,-64.0,Americas,South America,46735004,Grand pays,46.74,Sud,restcountries_v1,2025-11-24,0.95,Amériques
+132,Azerbaijan,Baku,40.5,47.5,Asia,Western Asia,10241722,Grand pays,10.24,Nord,restcountries_v1,2025-11-24,0.95,Asie
+133,Uganda,Kampala,1.0,32.0,Africa,Eastern Africa,45905417,Grand pays,45.91,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+134,Niger,Niamey,16.0,8.0,Africa,Western Africa,26312034,Grand pays,26.31,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+135,Christmas Island,Flying Fish Cove,-10.5,105.66666666,Oceania,Australia and New Zealand,1692,Petit pays,0.0,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+136,Myanmar,Naypyidaw,22.0,98.0,Asia,South-Eastern Asia,51316756,Très grand pays,51.32,Nord,restcountries_v1,2025-11-24,0.95,Asie
+137,Poland,Warsaw,52.0,20.0,Europe,Central Europe,37392000,Grand pays,37.39,Nord,restcountries_v1,2025-11-24,0.95,Europe
+138,Jordan,Amman,31.0,36.0,Asia,Western Asia,11734000,Grand pays,11.73,Nord,restcountries_v1,2025-11-24,0.95,Asie
+139,Hong Kong,City of Victoria,22.267,114.188,Asia,Eastern Asia,7527500,Moyen pays,7.53,Nord,restcountries_v1,2025-11-24,0.95,Asie
+140,DR Congo,Kinshasa,0.0,25.0,Africa,Middle Africa,112832000,Très grand pays,112.83,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+141,Eritrea,Asmara,15.0,39.0,Africa,Eastern Africa,3607000,Moyen pays,3.61,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+142,Kiribati,South Tarawa,1.41666666,173.0,Oceania,Micronesia,120740,Petit pays,0.12,Nord,restcountries_v1,2025-11-24,0.95,Océanie
+143,Marshall Islands,Majuro,9.0,168.0,Oceania,Micronesia,42418,Petit pays,0.04,Nord,restcountries_v1,2025-11-24,0.95,Océanie
+144,Burkina Faso,Ouagadougou,13.0,-2.0,Africa,Western Africa,24070553,Grand pays,24.07,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+145,Zimbabwe,Harare,-20.0,30.0,Africa,Southern Africa,17073087,Grand pays,17.07,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+146,Kenya,Nairobi,1.0,38.0,Africa,Eastern Africa,53330978,Très grand pays,53.33,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+147,Comoros,Moroni,-12.16666666,44.25,Africa,Eastern Africa,919901,Petit pays,0.92,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+148,Gibraltar,Gibraltar,36.13333333,-5.35,Europe,Southern Europe,38000,Petit pays,0.04,Nord,restcountries_v1,2025-11-24,0.95,Europe
+149,Brunei,Bandar Seri Begawan,4.5,114.66666666,Asia,South-Eastern Asia,455500,Petit pays,0.46,Nord,restcountries_v1,2025-11-24,0.95,Asie
+150,Sweden,Stockholm,62.0,15.0,Europe,Northern Europe,10605098,Grand pays,10.61,Nord,restcountries_v1,2025-11-24,0.95,Europe
+151,Lesotho,Maseru,-29.5,28.5,Africa,Southern Africa,2116427,Moyen pays,2.12,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+152,Isle of Man,Douglas,54.25,-4.5,Europe,Northern Europe,84530,Petit pays,0.08,Nord,restcountries_v1,2025-11-24,0.95,Europe
+153,Micronesia,Palikir,6.91666666,158.25,Oceania,Micronesia,105564,Petit pays,0.11,Nord,restcountries_v1,2025-11-24,0.95,Océanie
+154,Tanzania,Dodoma,-6.0,35.0,Africa,Eastern Africa,68153004,Très grand pays,68.15,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+155,Cape Verde,Praia,16.5388,-23.0418,Africa,Western Africa,491233,Petit pays,0.49,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+156,Afghanistan,Kabul,33.0,65.0,Asia,Southern Asia,43844000,Grand pays,43.84,Nord,restcountries_v1,2025-11-24,0.95,Asie
+157,Andorra,Andorra la Vella,42.5,1.5,Europe,Southern Europe,88406,Petit pays,0.09,Nord,restcountries_v1,2025-11-24,0.95,Europe
+158,Greece,Athens,39.0,22.0,Europe,Southern Europe,10400720,Grand pays,10.4,Nord,restcountries_v1,2025-11-24,0.95,Europe
+159,Vietnam,Hanoi,16.16666666,107.83333333,Asia,South-Eastern Asia,101343800,Très grand pays,101.34,Nord,restcountries_v1,2025-11-24,0.95,Asie
+160,French Southern and Antarctic Lands,Port-aux-Français,-49.25,69.167,Antarctic,,400,Petit pays,0.0,Sud,restcountries_v1,2025-11-24,0.95,
+161,Iraq,Baghdad,33.0,44.0,Asia,Western Asia,46118793,Grand pays,46.12,Nord,restcountries_v1,2025-11-24,0.95,Asie
+162,Libya,Tripoli,25.0,17.0,Africa,Northern Africa,7459000,Moyen pays,7.46,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+163,Portugal,Lisbon,39.5,-8.0,Europe,Southern Europe,10749635,Grand pays,10.75,Nord,restcountries_v1,2025-11-24,0.95,Europe
+164,Pakistan,Islamabad,30.0,70.0,Asia,Southern Asia,241499431,Très grand pays,241.5,Nord,restcountries_v1,2025-11-24,0.95,Asie
+165,Maldives,Malé,3.25,73.0,Asia,Southern Asia,515132,Petit pays,0.52,Nord,restcountries_v1,2025-11-24,0.95,Asie
+166,Morocco,Rabat,32.0,-5.0,Africa,Northern Africa,36828330,Grand pays,36.83,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+167,Bosnia and Herzegovina,Sarajevo,44.0,18.0,Europe,Southeast Europe,3422000,Moyen pays,3.42,Nord,restcountries_v1,2025-11-24,0.95,Europe
+168,Samoa,Apia,-13.58333333,-172.33333333,Oceania,Polynesia,205557,Petit pays,0.21,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+169,Palestine,Ramallah,31.9,35.2,Asia,Western Asia,5483450,Moyen pays,5.48,Nord,restcountries_v1,2025-11-24,0.95,Asie
+170,Oman,Muscat,21.0,57.0,Asia,Western Asia,5343630,Moyen pays,5.34,Nord,restcountries_v1,2025-11-24,0.95,Asie
+171,Bahrain,Manama,26.0,50.55,Asia,Western Asia,1594654,Moyen pays,1.59,Nord,restcountries_v1,2025-11-24,0.95,Asie
+172,United States,"Washington, D.C.",38.0,-97.0,Americas,North America,340110988,Très grand pays,340.11,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+173,Puerto Rico,San Juan,18.25,-66.5,Americas,Caribbean,3203295,Moyen pays,3.2,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+174,Jersey,Saint Helier,49.25,-2.16666666,Europe,Northern Europe,103267,Petit pays,0.1,Nord,restcountries_v1,2025-11-24,0.95,Europe
+175,North Macedonia,Skopje,41.83333333,22.0,Europe,Southeast Europe,1822612,Moyen pays,1.82,Nord,restcountries_v1,2025-11-24,0.95,Europe
+176,Tunisia,Tunis,34.0,9.0,Africa,Northern Africa,11972169,Grand pays,11.97,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+177,Trinidad and Tobago,Port of Spain,10.6918,-61.2225,Americas,Caribbean,1367764,Moyen pays,1.37,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+178,Estonia,Tallinn,59.0,26.0,Europe,Northern Europe,1369995,Moyen pays,1.37,Nord,restcountries_v1,2025-11-24,0.95,Europe
+179,Singapore,Singapore,1.36666666,103.8,Asia,South-Eastern Asia,6110200,Moyen pays,6.11,Nord,restcountries_v1,2025-11-24,0.95,Asie
+180,Panama,Panama City,9.0,-80.0,Americas,Central America,4064780,Moyen pays,4.06,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+181,Switzerland,Bern,47.0,8.0,Europe,Western Europe,9082848,Moyen pays,9.08,Nord,restcountries_v1,2025-11-24,0.95,Europe
+182,Uruguay,Montevideo,-33.0,-56.0,Americas,South America,3499451,Moyen pays,3.5,Sud,restcountries_v1,2025-11-24,0.95,Amériques
+183,Tajikistan,Dushanbe,39.0,71.0,Asia,Central Asia,10499000,Grand pays,10.5,Nord,restcountries_v1,2025-11-24,0.95,Asie
+184,Taiwan,Taipei,23.5,121.0,Asia,Eastern Asia,23317031,Grand pays,23.32,Nord,restcountries_v1,2025-11-24,0.95,Asie
+185,South Africa,Pretoria,-29.0,24.0,Africa,Southern Africa,63100945,Très grand pays,63.1,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+186,Liechtenstein,Vaduz,47.26666666,9.53333333,Europe,Western Europe,40900,Petit pays,0.04,Nord,restcountries_v1,2025-11-24,0.95,Europe
+187,Brazil,Brasília,-10.0,-55.0,Americas,South America,213421037,Très grand pays,213.42,Sud,restcountries_v1,2025-11-24,0.95,Amériques
+188,Armenia,Yerevan,40.0,45.0,Asia,Western Asia,3076200,Moyen pays,3.08,Nord,restcountries_v1,2025-11-24,0.95,Asie
+189,Georgia,Tbilisi,42.0,43.5,Asia,Western Asia,4000921,Moyen pays,4.0,Nord,restcountries_v1,2025-11-24,0.95,Asie
+190,Åland Islands,Mariehamn,60.116667,19.9,Europe,Northern Europe,30654,Petit pays,0.03,Nord,restcountries_v1,2025-11-24,0.95,Europe
+191,Qatar,Doha,25.5,51.25,Asia,Western Asia,3173024,Moyen pays,3.17,Nord,restcountries_v1,2025-11-24,0.95,Asie
+192,Dominica,Roseau,15.41666666,-61.33333333,Americas,Caribbean,67408,Petit pays,0.07,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+193,Ukraine,Kyiv,49.0,32.0,Europe,Eastern Europe,32862000,Grand pays,32.86,Nord,restcountries_v1,2025-11-24,0.95,Europe
+194,Guinea,Conakry,11.0,-10.0,Africa,Western Africa,14363931,Grand pays,14.36,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+195,Western Sahara,El Aaiún,24.5,-13.0,Africa,Northern Africa,600904,Petit pays,0.6,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+196,Czechia,Prague,49.75,15.5,Europe,Central Europe,10882341,Grand pays,10.88,Nord,restcountries_v1,2025-11-24,0.95,Europe
+197,Austria,Vienna,47.33333333,13.33333333,Europe,Central Europe,9200931,Moyen pays,9.2,Nord,restcountries_v1,2025-11-24,0.95,Europe
+198,Saint Kitts and Nevis,Basseterre,17.33333333,-62.75,Americas,Caribbean,51320,Petit pays,0.05,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+199,Saint Lucia,Castries,13.88333333,-60.96666666,Americas,Caribbean,184100,Petit pays,0.18,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+200,Yemen,Sana'a,15.0,48.0,Asia,Western Asia,32684503,Grand pays,32.68,Nord,restcountries_v1,2025-11-24,0.95,Asie
+201,Rwanda,Kigali,-2.0,30.0,Africa,Eastern Africa,14104969,Grand pays,14.1,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+202,Monaco,Monaco,43.73333333,7.4,Europe,Western Europe,38423,Petit pays,0.04,Nord,restcountries_v1,2025-11-24,0.95,Europe
+203,São Tomé and Príncipe,São Tomé,1.0,7.0,Africa,Middle Africa,209607,Petit pays,0.21,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+204,Republic of the Congo,Brazzaville,-1.0,15.0,Africa,Middle Africa,6142180,Moyen pays,6.14,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+205,Paraguay,Asunción,-23.0,-58.0,Americas,South America,6109644,Moyen pays,6.11,Sud,restcountries_v1,2025-11-24,0.95,Amériques
+206,Mozambique,Maputo,-18.25,35.0,Africa,Eastern Africa,34090466,Grand pays,34.09,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+207,France,Paris,46.0,2.0,Europe,Western Europe,66351959,Très grand pays,66.35,Nord,restcountries_v1,2025-11-24,0.95,Europe
+208,Eswatini,Mbabane,-26.5,31.5,Africa,Southern Africa,1235549,Moyen pays,1.24,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+209,Barbados,Bridgetown,13.16666666,-59.53333333,Americas,Caribbean,267800,Petit pays,0.27,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+210,Spain,Madrid,40.0,-4.0,Europe,Southern Europe,49315949,Grand pays,49.32,Nord,restcountries_v1,2025-11-24,0.95,Europe
+211,Thailand,Bangkok,15.0,100.0,Asia,South-Eastern Asia,65859640,Très grand pays,65.86,Nord,restcountries_v1,2025-11-24,0.95,Asie
+212,Guinea-Bissau,Bissau,12.0,-15.0,Africa,Western Africa,1781308,Moyen pays,1.78,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+213,Angola,Luanda,-12.5,18.5,Africa,Middle Africa,36170961,Grand pays,36.17,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+214,India,New Delhi,20.0,77.0,Asia,Southern Asia,1417492000,Très grand pays,1417.49,Nord,restcountries_v1,2025-11-24,0.95,Asie
+215,Martinique,Fort-de-France,14.666667,-61.0,Americas,Caribbean,349925,Petit pays,0.35,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+216,New Caledonia,Nouméa,-21.5,165.5,Oceania,Melanesia,264596,Petit pays,0.26,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+217,Seychelles,Victoria,-4.58333333,55.66666666,Africa,Eastern Africa,122729,Petit pays,0.12,Sud,restcountries_v1,2025-11-24,0.95,Afrique
+218,Falkland Islands,Stanley,-51.75,-59.0,Americas,South America,3662,Petit pays,0.0,Sud,restcountries_v1,2025-11-24,0.95,Amériques
+219,United Kingdom,London,54.0,-2.0,Europe,Northern Europe,69281437,Très grand pays,69.28,Nord,restcountries_v1,2025-11-24,0.95,Europe
+220,Fiji,Suva,-17.7134,178.065,Oceania,Melanesia,900869,Petit pays,0.9,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+221,San Marino,City of San Marino,43.76666666,12.41666666,Europe,Southern Europe,34132,Petit pays,0.03,Nord,restcountries_v1,2025-11-24,0.95,Europe
+222,Mali,Bamako,17.0,-4.0,Africa,Western Africa,22395489,Grand pays,22.4,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+223,Canada,Ottawa,60.0,-95.0,Americas,North America,41651653,Grand pays,41.65,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+224,Jamaica,Kingston,18.25,-77.5,Americas,Caribbean,2825544,Moyen pays,2.83,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+225,Nauru,Yaren,-0.53333333,166.91666666,Oceania,Micronesia,11680,Petit pays,0.01,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+226,Indonesia,Jakarta,-5.0,120.0,Asia,South-Eastern Asia,284438782,Très grand pays,284.44,Sud,restcountries_v1,2025-11-24,0.95,Asie
+227,Guam,Hagåtña,13.46666666,144.78333333,Oceania,Micronesia,153836,Petit pays,0.15,Nord,restcountries_v1,2025-11-24,0.95,Océanie
+228,Ivory Coast,Yamoussoukro,8.0,-5.0,Africa,Western Africa,31719275,Grand pays,31.72,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+229,Kuwait,Kuwait City,29.5,45.75,Asia,Western Asia,4881254,Moyen pays,4.88,Nord,restcountries_v1,2025-11-24,0.95,Asie
+230,Philippines,Manila,13.0,122.0,Asia,South-Eastern Asia,114123600,Très grand pays,114.12,Nord,restcountries_v1,2025-11-24,0.95,Asie
+231,Guyana,Georgetown,5.0,-59.0,Americas,South America,772975,Petit pays,0.77,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+232,Hungary,Budapest,47.0,20.0,Europe,Central Europe,9539502,Moyen pays,9.54,Nord,restcountries_v1,2025-11-24,0.95,Europe
+233,Mexico,Mexico City,23.0,-102.0,Americas,North America,130575786,Très grand pays,130.58,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+234,North Korea,Pyongyang,40.0,127.0,Asia,Eastern Asia,25950000,Grand pays,25.95,Nord,restcountries_v1,2025-11-24,0.95,Asie
+235,Romania,Bucharest,46.0,25.0,Europe,Southeast Europe,19036031,Grand pays,19.04,Nord,restcountries_v1,2025-11-24,0.95,Europe
+236,Suriname,Paramaribo,4.0,-56.0,Americas,South America,616500,Petit pays,0.62,Nord,restcountries_v1,2025-11-24,0.95,Amériques
+237,American Samoa,Pago Pago,-14.33333333,-170.0,Oceania,Polynesia,49710,Petit pays,0.05,Sud,restcountries_v1,2025-11-24,0.95,Océanie
+238,Nepal,Kathmandu,28.0,84.0,Asia,Southern Asia,29911840,Grand pays,29.91,Nord,restcountries_v1,2025-11-24,0.95,Asie
+239,Chad,N'Djamena,15.0,19.0,Africa,Middle Africa,19340757,Grand pays,19.34,Nord,restcountries_v1,2025-11-24,0.95,Afrique
+240,Serbia,Belgrade,44.0,21.0,Europe,Southeast Europe,6567783,Moyen pays,6.57,Nord,restcountries_v1,2025-11-24,0.95,Europe
+241,Cambodia,Phnom Penh,13.0,105.0,Asia,South-Eastern Asia,17577760,Grand pays,17.58,Nord,restcountries_v1,2025-11-24,0.95,Asie
+242,Malaysia,Kuala Lumpur,2.5,112.5,Asia,South-Eastern Asia,34231700,Grand pays,34.23,Nord,restcountries_v1,2025-11-24,0.95,Asie
+243,Cyprus,Nicosia,35.0,33.0,Europe,Southern Europe,1442614,Moyen pays,1.44,Nord,restcountries_v1,2025-11-24,0.95,Europe

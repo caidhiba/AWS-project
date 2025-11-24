@@ -1,0 +1,243 @@
+country,pm25,continent,population_category
+Afghanistan,80.72,Asie,Grand pays
+Albania,20.63,Europe,Moyen pays
+Algeria,24.21,Afrique,Grand pays
+American Samoa,10.93,Océanie,Petit pays
+Andorra,18.46,Europe,Petit pays
+Angola,35.55,Afrique,Grand pays
+Anguilla,27.13,Amériques,Petit pays
+Antigua and Barbuda,21.2,Amériques,Petit pays
+Argentina,28.0,Amériques,Grand pays
+Armenia,49.29,Asie,Moyen pays
+Aruba,12.56,Amériques,Petit pays
+Australia,5.39,Océanie,Grand pays
+Austria,16.05,Europe,Moyen pays
+Azerbaijan,38.74,Asie,Grand pays
+Bahamas,19.62,Amériques,Petit pays
+Bahrain,76.35,Asie,Moyen pays
+Bangladesh,79.38,Asie,Très grand pays
+Barbados,25.24,Amériques,Petit pays
+Belarus,19.85,Europe,Moyen pays
+Belgium,9.67,Europe,Grand pays
+Belize,25.52,Amériques,Petit pays
+Benin,19.45,Afrique,Grand pays
+Bermuda,18.21,Amériques,Petit pays
+Bhutan,72.8,Asie,Petit pays
+Bolivia,17.7,Amériques,Grand pays
+Bosnia and Herzegovina,9.49,Europe,Moyen pays
+Botswana,20.9,Afrique,Moyen pays
+Brazil,25.11,Amériques,Très grand pays
+British Virgin Islands,22.3,Amériques,Petit pays
+Brunei,25.31,Asie,Petit pays
+Bulgaria,23.9,Europe,Moyen pays
+Burkina Faso,25.18,Afrique,Grand pays
+Burundi,23.0,Afrique,Grand pays
+Cambodia,66.84,Asie,Grand pays
+Cameroon,38.15,Afrique,Grand pays
+Canada,24.29,Amériques,Grand pays
+Cape Verde,42.63,Afrique,Petit pays
+Caribbean Netherlands,29.35,Amériques,Petit pays
+Cayman Islands,34.12,Amériques,Petit pays
+Central African Republic,37.4,Afrique,Moyen pays
+Chad,32.74,Afrique,Grand pays
+Chile,17.97,Amériques,Grand pays
+China,126.15,Asie,Très grand pays
+Christmas Island,10.3,Océanie,Petit pays
+Cocos (Keeling) Islands,8.47,Océanie,Petit pays
+Colombia,34.99,Amériques,Très grand pays
+Comoros,34.18,Afrique,Petit pays
+Cook Islands,11.69,Océanie,Petit pays
+Costa Rica,25.11,Amériques,Moyen pays
+Croatia,23.09,Europe,Moyen pays
+Cuba,18.26,Amériques,Moyen pays
+Curaçao,16.04,Amériques,Petit pays
+Cyprus,24.38,Europe,Moyen pays
+Czechia,17.4,Europe,Grand pays
+DR Congo,47.18,Afrique,Très grand pays
+Denmark,14.98,Europe,Moyen pays
+Djibouti,29.39,Afrique,Moyen pays
+Dominica,34.36,Amériques,Petit pays
+Dominican Republic,19.44,Amériques,Grand pays
+Ecuador,31.18,Amériques,Grand pays
+Egypt,57.01,Afrique,Très grand pays
+El Salvador,20.55,Amériques,Moyen pays
+Equatorial Guinea,18.86,Afrique,Moyen pays
+Eritrea,22.11,Afrique,Moyen pays
+Estonia,19.92,Europe,Moyen pays
+Eswatini,35.27,Afrique,Moyen pays
+Ethiopia,45.15,Afrique,Très grand pays
+Falkland Islands,32.15,Amériques,Petit pays
+Faroe Islands,21.14,Europe,Petit pays
+Fiji,11.38,Océanie,Petit pays
+Finland,13.84,Europe,Moyen pays
+France,13.03,Europe,Très grand pays
+French Guiana,28.06,Amériques,Petit pays
+French Polynesia,6.41,Océanie,Petit pays
+Gabon,32.05,Afrique,Moyen pays
+Gambia,19.47,Afrique,Moyen pays
+Georgia,52.05,Asie,Moyen pays
+Germany,17.1,Europe,Très grand pays
+Ghana,31.64,Afrique,Grand pays
+Gibraltar,9.47,Europe,Petit pays
+Greece,15.7,Europe,Grand pays
+Greenland,21.87,Amériques,Petit pays
+Grenada,25.55,Amériques,Petit pays
+Guadeloupe,12.15,Amériques,Petit pays
+Guam,7.59,Océanie,Petit pays
+Guatemala,27.51,Amériques,Grand pays
+Guernsey,10.88,Europe,Petit pays
+Guinea,25.01,Afrique,Grand pays
+Guinea-Bissau,34.57,Afrique,Moyen pays
+Guyana,30.09,Amériques,Petit pays
+Haiti,16.21,Amériques,Grand pays
+Honduras,17.42,Amériques,Moyen pays
+Hong Kong,29.67,Asie,Moyen pays
+Hungary,8.63,Europe,Moyen pays
+Iceland,22.27,Europe,Petit pays
+India,120.97,Asie,Très grand pays
+Indonesia,83.02,Asie,Très grand pays
+Iran,35.53,Asie,Très grand pays
+Iraq,59.07,Asie,Grand pays
+Ireland,20.57,Europe,Moyen pays
+Isle of Man,11.8,Europe,Petit pays
+Israel,27.34,Asie,Grand pays
+Italy,18.09,Europe,Très grand pays
+Ivory Coast,21.66,Afrique,Grand pays
+Jamaica,30.98,Amériques,Moyen pays
+Japan,47.7,Asie,Très grand pays
+Jersey,16.96,Europe,Petit pays
+Jordan,48.32,Asie,Grand pays
+Kazakhstan,43.84,Asie,Grand pays
+Kenya,27.32,Afrique,Très grand pays
+Kiribati,8.8,Océanie,Petit pays
+Kosovo,18.32,Europe,Moyen pays
+Kuwait,35.97,Asie,Moyen pays
+Kyrgyzstan,54.28,Asie,Moyen pays
+Laos,42.87,Asie,Moyen pays
+Latvia,12.38,Europe,Moyen pays
+Lebanon,54.54,Asie,Moyen pays
+Lesotho,40.3,Afrique,Moyen pays
+Liberia,34.69,Afrique,Moyen pays
+Libya,19.49,Afrique,Moyen pays
+Liechtenstein,19.82,Europe,Petit pays
+Lithuania,12.2,Europe,Moyen pays
+Luxembourg,21.42,Europe,Petit pays
+Madagascar,33.78,Afrique,Grand pays
+Malawi,20.42,Afrique,Grand pays
+Malaysia,48.99,Asie,Grand pays
+Maldives,56.3,Asie,Petit pays
+Mali,32.71,Afrique,Grand pays
+Malta,14.1,Europe,Petit pays
+Marshall Islands,12.96,Océanie,Petit pays
+Martinique,12.65,Amériques,Petit pays
+Mauritania,20.45,Afrique,Moyen pays
+Mauritius,31.36,Afrique,Moyen pays
+Mayotte,25.24,Afrique,Petit pays
+Mexico,15.89,Amériques,Très grand pays
+Micronesia,5.37,Océanie,Petit pays
+Moldova,18.63,Europe,Moyen pays
+Monaco,8.2,Europe,Petit pays
+Mongolia,26.08,Asie,Moyen pays
+Montenegro,20.15,Europe,Petit pays
+Montserrat,31.07,Amériques,Petit pays
+Morocco,29.64,Afrique,Grand pays
+Mozambique,20.37,Afrique,Grand pays
+Myanmar,89.37,Asie,Très grand pays
+Namibia,30.48,Afrique,Moyen pays
+Nauru,11.9,Océanie,Petit pays
+Nepal,62.39,Asie,Grand pays
+Netherlands,25.09,Europe,Grand pays
+New Caledonia,6.48,Océanie,Petit pays
+New Zealand,13.76,Océanie,Moyen pays
+Nicaragua,32.54,Amériques,Moyen pays
+Niger,24.47,Afrique,Grand pays
+Nigeria,46.47,Afrique,Très grand pays
+Niue,5.36,Océanie,Petit pays
+Norfolk Island,9.55,Océanie,Petit pays
+North Korea,78.18,Asie,Grand pays
+North Macedonia,11.7,Europe,Moyen pays
+Northern Mariana Islands,5.46,Océanie,Petit pays
+Norway,15.64,Europe,Moyen pays
+Oman,29.42,Asie,Moyen pays
+Pakistan,84.56,Asie,Très grand pays
+Palau,14.07,Océanie,Petit pays
+Palestine,41.05,Asie,Moyen pays
+Panama,31.03,Amériques,Moyen pays
+Papua New Guinea,7.65,Océanie,Grand pays
+Paraguay,10.52,Amériques,Moyen pays
+Peru,20.97,Amériques,Grand pays
+Philippines,85.29,Asie,Très grand pays
+Pitcairn Islands,14.53,Océanie,Petit pays
+Poland,10.36,Europe,Grand pays
+Portugal,16.64,Europe,Grand pays
+Puerto Rico,28.25,Amériques,Moyen pays
+Qatar,47.48,Asie,Moyen pays
+Republic of the Congo,23.57,Afrique,Moyen pays
+Romania,14.65,Europe,Grand pays
+Russia,12.62,Europe,Très grand pays
+Rwanda,33.24,Afrique,Grand pays
+Réunion,36.02,Afrique,Petit pays
+Saint Barthélemy,24.3,Amériques,Petit pays
+"Saint Helena, Ascension and Tristan da Cunha",15.9,Afrique,Petit pays
+Saint Kitts and Nevis,33.72,Amériques,Petit pays
+Saint Lucia,17.84,Amériques,Petit pays
+Saint Martin,12.6,Amériques,Petit pays
+Saint Pierre and Miquelon,13.1,Amériques,Petit pays
+Saint Vincent and the Grenadines,15.98,Amériques,Petit pays
+Samoa,7.23,Océanie,Petit pays
+San Marino,9.12,Europe,Petit pays
+Saudi Arabia,60.8,Asie,Grand pays
+Senegal,29.14,Afrique,Grand pays
+Serbia,20.05,Europe,Moyen pays
+Seychelles,39.92,Afrique,Petit pays
+Sierra Leone,43.08,Afrique,Moyen pays
+Singapore,34.07,Asie,Moyen pays
+Sint Maarten,18.32,Amériques,Petit pays
+Slovakia,12.83,Europe,Moyen pays
+Slovenia,21.46,Europe,Moyen pays
+Solomon Islands,6.08,Océanie,Petit pays
+Somalia,38.68,Afrique,Grand pays
+South Africa,45.63,Afrique,Très grand pays
+South Korea,88.7,Asie,Très grand pays
+South Sudan,37.49,Afrique,Grand pays
+Spain,22.67,Europe,Grand pays
+Sri Lanka,29.31,Asie,Grand pays
+Sudan,41.29,Afrique,Très grand pays
+Suriname,10.25,Amériques,Petit pays
+Svalbard and Jan Mayen,24.86,Europe,Petit pays
+Sweden,18.44,Europe,Grand pays
+Switzerland,18.71,Europe,Moyen pays
+Syria,61.9,Asie,Grand pays
+São Tomé and Príncipe,17.2,Afrique,Petit pays
+Taiwan,58.51,Asie,Grand pays
+Tajikistan,42.04,Asie,Grand pays
+Tanzania,22.44,Afrique,Très grand pays
+Thailand,75.77,Asie,Très grand pays
+Timor-Leste,63.95,Asie,Moyen pays
+Togo,27.0,Afrique,Moyen pays
+Tokelau,11.0,Océanie,Petit pays
+Tonga,9.99,Océanie,Petit pays
+Trinidad and Tobago,32.32,Amériques,Moyen pays
+Tunisia,23.52,Afrique,Grand pays
+Turkey,44.85,Asie,Très grand pays
+Turkmenistan,47.26,Asie,Moyen pays
+Turks and Caicos Islands,26.22,Amériques,Petit pays
+Tuvalu,5.21,Océanie,Petit pays
+Uganda,33.78,Afrique,Grand pays
+Ukraine,15.46,Europe,Grand pays
+United Arab Emirates,37.0,Asie,Grand pays
+United Kingdom,14.09,Europe,Très grand pays
+United States,49.05,Amériques,Très grand pays
+United States Virgin Islands,33.21,Amériques,Petit pays
+Uruguay,19.81,Amériques,Moyen pays
+Uzbekistan,49.71,Asie,Grand pays
+Vanuatu,15.04,Océanie,Petit pays
+Vatican City,12.31,Europe,Petit pays
+Venezuela,15.35,Amériques,Grand pays
+Vietnam,79.14,Asie,Très grand pays
+Wallis and Futuna,12.25,Océanie,Petit pays
+Western Sahara,29.55,Afrique,Petit pays
+Yemen,76.35,Asie,Grand pays
+Zambia,16.28,Afrique,Grand pays
+Zimbabwe,33.52,Afrique,Grand pays
+Åland Islands,18.67,Europe,Petit pays

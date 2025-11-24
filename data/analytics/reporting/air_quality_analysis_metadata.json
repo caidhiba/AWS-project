@@ -1,0 +1,9 @@
+{
+  "analyse": "Qualité air par région",
+  "date_analyse": "2025-11-24T13:01:29.812227",
+  "nombre_pays": 242,
+  "nombre_mesures": 7260,
+  "moyenne_mondiale": 29.15,
+  "continent_plus_pollue": "Asie",
+  "continent_moins_pollue": "Océanie"
+}

@@ -1,0 +1,7 @@
+{
+  "couche": "RAW",
+  "source": "restcountries.com",
+  "date_collecte": "2025-11-24T12:19:27.385599",
+  "nombre_pays": 246,
+  "description": "Données brutes directement de l'API"
+}

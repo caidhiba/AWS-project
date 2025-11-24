@@ -1,0 +1,19 @@
+{
+  "couche": "PROCESSED",
+  "traitements_appliques": [
+    "Suppression des doublons",
+    "Filtrage population > 0",
+    "Validation coordonnées géographiques",
+    "Ajout identifiant unique",
+    "Réorganisation colonnes"
+  ],
+  "statistiques_nettoyage": {
+    "pays_initiaux": 246,
+    "doublons_supprimes": 0,
+    "populations_invalides": 3,
+    "coordonnees_invalides": 0,
+    "pays_finaux": 243
+  },
+  "date_traitement": "2025-11-24T12:22:45.598219",
+  "format": "csv"
+}
